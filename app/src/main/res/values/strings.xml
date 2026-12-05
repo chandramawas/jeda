@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Jeda</string>
+    <string name="accessibility_service_label">Jeda — Pemantau Guliran Sadar</string>
+    <string name="accessibility_service_description">Jeda hanya mendeteksi perpindahan aplikasi target dan frekuensi guliran tanpa membaca isi pesan, teks, atau konten layar Anda (Zero Content Capture).</string>
+    <string name="notification_channel_status_name">Pendampingan Tenang</string>
+    <string name="notification_channel_status_desc">Memberi tahu saat Jeda sedang aktif menemani penggunaan aplikasi Anda.</string>
+    <string name="notification_status_title">Jeda sedang menemani</string>
+    <string name="notification_status_text">Mode pengamatan tenang aktif</string>
+</resources>
